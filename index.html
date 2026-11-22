@@ -801,233 +801,372 @@
     </div>
 
     <!-- FLAGSHIP HERO SHOWCASE: CLOUDOPS-AI -->
-    <div class="mb-16 border-gradient glass-card rounded-3xl p-6 sm:p-10 relative overflow-hidden glow-cyan">
+    <div id="cloudops-ai" class="mb-16 border-gradient glass-card rounded-3xl p-6 sm:p-10 relative overflow-hidden glow-cyan">
       
       <!-- Ambient Glow in Card -->
-      <div class="absolute -top-24 -right-24 w-80 h-80 bg-sky-500/10 rounded-full blur-3xl pointer-events-none"></div>
-      <div class="absolute -bottom-24 -left-24 w-80 h-80 bg-indigo-500/10 rounded-full blur-3xl pointer-events-none"></div>
+      <div class="absolute -top-28 -right-28 w-96 h-96 bg-sky-500/10 rounded-full blur-3xl pointer-events-none"></div>
+      <div class="absolute -bottom-28 -left-28 w-96 h-96 bg-purple-500/10 rounded-full blur-3xl pointer-events-none"></div>
 
       <!-- Header & Badges -->
-      <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-4 mb-6">
+      <div class="flex flex-col lg:flex-row lg:items-start justify-between gap-6 mb-8">
         <div>
-          <div class="flex flex-wrap items-center gap-2 mb-2">
+          <div class="flex flex-wrap items-center gap-2 mb-3">
             <span class="px-3 py-1 rounded-full bg-gradient-to-r from-sky-500/20 to-indigo-500/20 text-sky-300 border border-sky-400/30 text-xs font-mono font-semibold flex items-center gap-1.5">
-              <i class="fa-solid fa-star text-amber-400 text-[11px]"></i> FLAGSHIP PROJECT
+              <i class="fa-solid fa-star text-amber-400 text-[11px]"></i> FLAGSHIP ENGINEERING SHOWCASE
             </span>
-            <span class="px-3 py-1 rounded-full bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 text-xs font-mono">
-              <span class="w-1.5 h-1.5 rounded-full bg-emerald-400 inline-block mr-1.5 animate-pulse"></span> Active Engineering
+            <span class="px-3 py-1 rounded-full bg-emerald-500/10 text-emerald-400 border border-emerald-500/20 text-xs font-mono flex items-center gap-1.5">
+              <span class="w-2 h-2 rounded-full bg-emerald-400 animate-pulse"></span> V1 Completed & CI-Verified
             </span>
-            <span class="px-3 py-1 rounded-full bg-slate-800 text-slate-300 text-xs font-mono">
-              Enterprise Cloud Reliability
+            <span class="px-3 py-1 rounded-full bg-purple-500/10 text-purple-300 border border-purple-500/20 text-xs font-mono flex items-center gap-1.5">
+              <i class="fa-solid fa-compass text-[11px]"></i> V2 Kickoff: 23 Nov 2026
             </span>
           </div>
+
           <h4 class="text-2xl sm:text-4xl font-extrabold text-white tracking-tight">
-            CloudOps-AI <span class="text-gradient-cyan">— Autonomous Cloud Operations Platform</span>
+            CloudOps-AI <span class="text-gradient-cyan">— Cloud Operations & Governance Platform</span>
           </h4>
+          <p class="text-slate-300 text-sm sm:text-base mt-2.5 max-w-4xl leading-relaxed">
+            A cloud operations platform designed to bring resource discovery, operational visibility, security controls, auditability, and governed infrastructure workflows into one console.
+          </p>
         </div>
 
         <!-- Links CTA -->
-        <div class="flex items-center gap-3">
+        <div class="flex flex-wrap items-center gap-3 shrink-0">
           <a href="https://github.com/vedantoncloud/CloudOps-AI" target="_blank" class="px-5 py-2.5 rounded-xl bg-gradient-to-r from-sky-500 to-blue-600 hover:from-sky-400 hover:to-blue-500 text-white font-semibold text-xs sm:text-sm shadow-lg shadow-sky-500/25 transition-all flex items-center gap-2">
             <i class="fa-brands fa-github text-base"></i> View Repository
           </a>
           <a href="https://github.com/vedantoncloud/CloudOps-AI#readme" target="_blank" class="px-4 py-2.5 rounded-xl bg-slate-900 border border-slate-700 hover:border-slate-500 text-slate-200 text-xs sm:text-sm font-medium transition-all flex items-center gap-2">
-            <i class="fa-solid fa-book-open text-xs"></i> Architecture Spec
+            <i class="fa-solid fa-book-open text-xs text-sky-400"></i> Architecture Spec
+          </a>
+          <a href="https://github.com/vedantoncloud/CloudOps-AI/blob/main/ROADMAP.md" target="_blank" class="px-4 py-2.5 rounded-xl bg-slate-900 border border-slate-700 hover:border-slate-500 text-slate-200 text-xs sm:text-sm font-medium transition-all flex items-center gap-2">
+            <i class="fa-solid fa-map-location-dot text-xs text-purple-400"></i> Roadmap
           </a>
         </div>
       </div>
 
-      <!-- Core Project Overview -->
-      <div class="bg-slate-900/60 border border-slate-800 rounded-2xl p-5 sm:p-6 mb-8 text-slate-300 text-sm sm:text-base leading-relaxed">
-        <p class="font-normal">
-          <strong class="text-white font-semibold">CloudOps-AI</strong> is an intelligent autonomous cloud operations platform engineered to simplify infrastructure monitoring, incident diagnosis, operational planning, and safe remediation. It combines AI-driven decision-making with cloud automation, persistent audit trails, security controls, and reliable execution workflows to move beyond traditional passive monitoring toward truly autonomous cloud operations.
-        </p>
-      </div>
-
-      <!-- Architecture Pipeline Visual -->
-      <div class="mb-10">
-        <h5 class="text-xs font-mono uppercase tracking-widest text-slate-400 mb-4 flex items-center gap-2">
-          <i class="fa-solid fa-diagram-project text-sky-400"></i> Platform Operational Architecture & Workflow
-        </h5>
-        
-        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-3">
-          
-          <div class="bg-slate-950/80 border border-slate-800 rounded-xl p-4 flex flex-col justify-between">
-            <div>
-              <span class="text-[10px] font-mono text-sky-400 font-bold block mb-1">STAGE 01</span>
-              <h6 class="text-sm font-bold text-white mb-1">Telemetry & Ingestion</h6>
-              <p class="text-xs text-slate-400 leading-snug">Multi-tenant read-only discovery of EC2, S3, RDS & Prometheus metric streams.</p>
-            </div>
-            <span class="mt-3 text-[11px] font-mono text-slate-500"><i class="fa-solid fa-cloud-arrow-down text-sky-400 mr-1"></i> AWS STS AssumeRole</span>
-          </div>
-
-          <div class="bg-slate-950/80 border border-slate-800 rounded-xl p-4 flex flex-col justify-between">
-            <div>
-              <span class="text-[10px] font-mono text-indigo-400 font-bold block mb-1">STAGE 02</span>
-              <h6 class="text-sm font-bold text-white mb-1">AI Diagnostic Engine</h6>
-              <p class="text-xs text-slate-400 leading-snug">Anomaly diagnosis, posture analysis, and automated root-cause hypothesis generation.</p>
-            </div>
-            <span class="mt-3 text-[11px] font-mono text-slate-500"><i class="fa-solid fa-brain text-indigo-400 mr-1"></i> LLM Reasoning</span>
-          </div>
-
-          <div class="bg-slate-950/80 border border-slate-800 rounded-xl p-4 flex flex-col justify-between">
-            <div>
-              <span class="text-[10px] font-mono text-amber-400 font-bold block mb-1">STAGE 03</span>
-              <h6 class="text-sm font-bold text-white mb-1">Action Planning</h6>
-              <p class="text-xs text-slate-400 leading-snug">Deterministic action plan formulation with strict dependency checks and blast-radius scoring.</p>
-            </div>
-            <span class="mt-3 text-[11px] font-mono text-slate-500"><i class="fa-solid fa-clipboard-check text-amber-400 mr-1"></i> Dry-Run Engine</span>
-          </div>
-
-          <div class="bg-slate-950/80 border border-slate-800 rounded-xl p-4 flex flex-col justify-between">
-            <div>
-              <span class="text-[10px] font-mono text-emerald-400 font-bold block mb-1">STAGE 04</span>
-              <h6 class="text-sm font-bold text-white mb-1">Controlled Remediation</h6>
-              <p class="text-xs text-slate-400 leading-snug">Approval-gated execution with pre-change state snapshots and instant rollback triggers.</p>
-            </div>
-            <span class="mt-3 text-[11px] font-mono text-slate-500"><i class="fa-solid fa-rotate-left text-emerald-400 mr-1"></i> Rollback Safe</span>
-          </div>
-
-          <div class="bg-slate-950/80 border border-slate-800 rounded-xl p-4 flex flex-col justify-between">
-            <div>
-              <span class="text-[10px] font-mono text-purple-400 font-bold block mb-1">STAGE 05</span>
-              <h6 class="text-sm font-bold text-white mb-1">Audit & Governance</h6>
-              <p class="text-xs text-slate-400 leading-snug">Tamper-evident, hash-chained ledger logging all operations with complete idempotency.</p>
-            </div>
-            <span class="mt-3 text-[11px] font-mono text-slate-500"><i class="fa-solid fa-fingerprint text-purple-400 mr-1"></i> Hash-Chained Trail</span>
-          </div>
-
+      <!-- Verified V1 Telemetry / Engineering Metrics Strip -->
+      <div class="grid grid-cols-2 sm:grid-cols-4 gap-3 sm:gap-4 mb-10">
+        <div class="bg-slate-950/70 border border-slate-800 rounded-xl p-4">
+          <span class="text-[11px] font-mono text-slate-400 uppercase tracking-wider block">Backend Test Suite</span>
+          <span class="text-xl sm:text-2xl font-bold font-mono text-sky-400 mt-1 block">2,360+ Tests</span>
+          <span class="text-[11px] text-slate-500">Across 398 test modules</span>
+        </div>
+        <div class="bg-slate-950/70 border border-slate-800 rounded-xl p-4">
+          <span class="text-[11px] font-mono text-slate-400 uppercase tracking-wider block">CI Quality Gates</span>
+          <span class="text-xl sm:text-2xl font-bold font-mono text-emerald-400 mt-1 block">3 Automated Jobs</span>
+          <span class="text-[11px] text-slate-500">Tests, MySQL & Pip-Audit</span>
+        </div>
+        <div class="bg-slate-950/70 border border-slate-800 rounded-xl p-4">
+          <span class="text-[11px] font-mono text-slate-400 uppercase tracking-wider block">Container Hardening</span>
+          <span class="text-xl sm:text-2xl font-bold font-mono text-indigo-400 mt-1 block">Non-Root + RO</span>
+          <span class="text-[11px] text-slate-500">CapDrop ALL, PIDs Limit 128</span>
+        </div>
+        <div class="bg-slate-950/70 border border-slate-800 rounded-xl p-4">
+          <span class="text-[11px] font-mono text-slate-400 uppercase tracking-wider block">Safety Guardrail</span>
+          <span class="text-xl sm:text-2xl font-bold font-mono text-amber-400 mt-1 block">Dry-Run Only</span>
+          <span class="text-[11px] text-slate-500">Live mutations disabled</span>
         </div>
       </div>
 
-      <!-- Key Capabilities 6-Pillar Grid -->
+      <!-- SECTION 2: V1 COMPLETED & CI-VERIFIED CAPABILITIES (8-Pillar Engineering Grid) -->
       <div class="mb-10">
-        <h5 class="text-xs font-mono uppercase tracking-widest text-slate-400 mb-4 flex items-center gap-2">
-          <i class="fa-solid fa-microchip text-sky-400"></i> Key Technical Capabilities & Enterprise Reliability
-        </h5>
+        <div class="flex items-center justify-between mb-5 pb-3 border-b border-slate-800/80">
+          <div>
+            <h5 class="text-xs font-mono uppercase tracking-widest text-emerald-400 flex items-center gap-2">
+              <i class="fa-solid fa-circle-check"></i> V1 Completed & Verified Architecture
+            </h5>
+            <p class="text-xs text-slate-400 mt-1">Core platform capabilities fully implemented, tested, and passing CI on the main branch.</p>
+          </div>
+          <span class="hidden sm:inline-flex px-2.5 py-1 rounded bg-slate-900 border border-slate-800 text-[11px] font-mono text-slate-400">
+            Commit 6e3d471 • CI Run #45021912420
+          </span>
+        </div>
 
-        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
           
-          <div class="bg-slate-950/50 border border-slate-800/90 rounded-xl p-4">
-            <div class="flex items-center gap-2.5 mb-2">
-              <div class="w-8 h-8 rounded-lg bg-sky-500/10 text-sky-400 flex items-center justify-center text-sm">
-                <i class="fa-solid fa-robot"></i>
+          <!-- Capability 1 -->
+          <div class="bg-slate-950/60 border border-slate-800/90 rounded-2xl p-4 sm:p-5 flex flex-col justify-between hover:border-sky-500/30 transition-all">
+            <div>
+              <div class="w-9 h-9 rounded-xl bg-sky-500/10 text-sky-400 flex items-center justify-center text-base mb-3">
+                <i class="fa-solid fa-magnifying-glass-chart"></i>
               </div>
-              <h6 class="text-sm font-bold text-white">AI Operations & Incident Analysis</h6>
+              <h6 class="text-sm font-bold text-white mb-1.5">AWS Resource Discovery</h6>
+              <p class="text-xs text-slate-400 leading-relaxed">
+                Multi-region inventory of EC2 instances, regional EBS volumes/snapshots, S3 buckets/objects, and RDS instances/snapshots with bounded pagination and spreadsheet-safe CSV exports.
+              </p>
             </div>
-            <p class="text-xs text-slate-400 leading-relaxed">
-              Synthesizes distributed multi-cloud telemetry, evaluates infrastructure health metrics, and detects security drift across cloud workloads.
-            </p>
+            <span class="mt-3 pt-3 border-t border-slate-800/60 text-[11px] font-mono text-slate-500 flex items-center gap-1.5">
+              <i class="fa-brands fa-aws text-sky-400"></i> EC2, S3, EBS, RDS
+            </span>
           </div>
 
-          <div class="bg-slate-950/50 border border-slate-800/90 rounded-xl p-4">
-            <div class="flex items-center gap-2.5 mb-2">
-              <div class="w-8 h-8 rounded-lg bg-indigo-500/10 text-indigo-400 flex items-center justify-center text-sm">
-                <i class="fa-solid fa-brain"></i>
+          <!-- Capability 2 -->
+          <div class="bg-slate-950/60 border border-slate-800/90 rounded-2xl p-4 sm:p-5 flex flex-col justify-between hover:border-indigo-500/30 transition-all">
+            <div>
+              <div class="w-9 h-9 rounded-xl bg-indigo-500/10 text-indigo-400 flex items-center justify-center text-base mb-3">
+                <i class="fa-solid fa-chart-line"></i>
               </div>
-              <h6 class="text-sm font-bold text-white">Intelligent Diagnosis & Planning</h6>
+              <h6 class="text-sm font-bold text-white mb-1.5">Fleet Insights & Telemetry</h6>
+              <p class="text-xs text-slate-400 leading-relaxed">
+                Fleet-wide EC2 efficiency, cost, rightsizing, and security posture analytics. Historical CloudWatch CPU and network bandwidth trends, system reachability, and maintenance tracking.
+              </p>
             </div>
-            <p class="text-xs text-slate-400 leading-relaxed">
-              Generates structured remediation plans, mapping proposed operational changes with clear risk tiers and dependency trees.
-            </p>
+            <span class="mt-3 pt-3 border-t border-slate-800/60 text-[11px] font-mono text-slate-500 flex items-center gap-1.5">
+              <i class="fa-solid fa-server text-indigo-400"></i> CloudWatch Metrics
+            </span>
           </div>
 
-          <div class="bg-slate-950/50 border border-slate-800/90 rounded-xl p-4">
-            <div class="flex items-center gap-2.5 mb-2">
-              <div class="w-8 h-8 rounded-lg bg-emerald-500/10 text-emerald-400 flex items-center justify-center text-sm">
-                <i class="fa-solid fa-check-double"></i>
+          <!-- Capability 3 -->
+          <div class="bg-slate-950/60 border border-slate-800/90 rounded-2xl p-4 sm:p-5 flex flex-col justify-between hover:border-emerald-500/30 transition-all">
+            <div>
+              <div class="w-9 h-9 rounded-xl bg-emerald-500/10 text-emerald-400 flex items-center justify-center text-base mb-3">
+                <i class="fa-solid fa-bolt"></i>
               </div>
-              <h6 class="text-sm font-bold text-white">Controlled Remediation & Verification</h6>
+              <h6 class="text-sm font-bold text-white mb-1.5">FastAPI & Strict Contracts</h6>
+              <p class="text-xs text-slate-400 leading-relaxed">
+                High-throughput async backend with structured JSON access logs, validated <code class="text-emerald-300">X-Request-ID</code> correlation, bounded AWS client timeouts, and sanitized <code class="text-emerald-300">503</code> error boundaries.
+              </p>
             </div>
-            <p class="text-xs text-slate-400 leading-relaxed">
-              Executes remediations within strict safety bounds, running automated post-execution verification to assert desired system state.
-            </p>
+            <span class="mt-3 pt-3 border-t border-slate-800/60 text-[11px] font-mono text-slate-500 flex items-center gap-1.5">
+              <i class="fa-solid fa-shield text-emerald-400"></i> Fail-Closed Contracts
+            </span>
           </div>
 
-          <div class="bg-slate-950/50 border border-slate-800/90 rounded-xl p-4">
-            <div class="flex items-center gap-2.5 mb-2">
-              <div class="w-8 h-8 rounded-lg bg-purple-500/10 text-purple-400 flex items-center justify-center text-sm">
-                <i class="fa-solid fa-shield-halved"></i>
+          <!-- Capability 4 -->
+          <div class="bg-slate-950/60 border border-slate-800/90 rounded-2xl p-4 sm:p-5 flex flex-col justify-between hover:border-amber-500/30 transition-all">
+            <div>
+              <div class="w-9 h-9 rounded-xl bg-amber-500/10 text-amber-400 flex items-center justify-center text-base mb-3">
+                <i class="fa-solid fa-key"></i>
               </div>
-              <h6 class="text-sm font-bold text-white">Audit Trails & Idempotency</h6>
+              <h6 class="text-sm font-bold text-white mb-1.5">Auth & Tenant Boundaries</h6>
+              <p class="text-xs text-slate-400 leading-relaxed">
+                Bearer-token RBAC (<code class="text-amber-300">reader</code>, <code class="text-amber-300">operator</code>, <code class="text-amber-300">admin</code>). In production, unmapped tenant AWS calls fail closed; mapped tenants use dedicated <code class="text-amber-300">sts:AssumeRole</code> credentials.
+              </p>
             </div>
-            <p class="text-xs text-slate-400 leading-relaxed">
-              Provides immutable cryptographic audit trails, strictly idempotent execution semantics, and end-to-end operational traceability.
-            </p>
+            <span class="mt-3 pt-3 border-t border-slate-800/60 text-[11px] font-mono text-slate-500 flex items-center gap-1.5">
+              <i class="fa-solid fa-id-badge text-amber-400"></i> STS Role Assumption
+            </span>
           </div>
 
-          <div class="bg-slate-950/50 border border-slate-800/90 rounded-xl p-4">
-            <div class="flex items-center gap-2.5 mb-2">
-              <div class="w-8 h-8 rounded-lg bg-amber-500/10 text-amber-400 flex items-center justify-center text-sm">
+          <!-- Capability 5 -->
+          <div class="bg-slate-950/60 border border-slate-800/90 rounded-2xl p-4 sm:p-5 flex flex-col justify-between hover:border-purple-500/30 transition-all">
+            <div>
+              <div class="w-9 h-9 rounded-xl bg-purple-500/10 text-purple-400 flex items-center justify-center text-base mb-3">
+                <i class="fa-solid fa-fingerprint"></i>
+              </div>
+              <h6 class="text-sm font-bold text-white mb-1.5">Audit Trail & Traceability</h6>
+              <p class="text-xs text-slate-400 leading-relaxed">
+                Tamper-evident, cryptographic hash-chained audit ledgers with actor attribution. Includes admin-only online SQLite database snapshots and offline verification via <code class="text-purple-300">verify_audit_chain.py</code>.
+              </p>
+            </div>
+            <span class="mt-3 pt-3 border-t border-slate-800/60 text-[11px] font-mono text-slate-500 flex items-center gap-1.5">
+              <i class="fa-solid fa-link text-purple-400"></i> Cryptographic Hash Chain
+            </span>
+          </div>
+
+          <!-- Capability 6 -->
+          <div class="bg-slate-950/60 border border-slate-800/90 rounded-2xl p-4 sm:p-5 flex flex-col justify-between hover:border-rose-500/30 transition-all">
+            <div>
+              <div class="w-9 h-9 rounded-xl bg-rose-500/10 text-rose-400 flex items-center justify-center text-base mb-3">
+                <i class="fa-solid fa-clipboard-check"></i>
+              </div>
+              <h6 class="text-sm font-bold text-white mb-1.5">Governed Approval Gates</h6>
+              <p class="text-xs text-slate-400 leading-relaxed">
+                Deterministic action plan formulation with risk tiers, dependency checks, and approval gates. Rejections enforce documented reasons; review states persist durably across restarts.
+              </p>
+            </div>
+            <span class="mt-3 pt-3 border-t border-slate-800/60 text-[11px] font-mono text-slate-500 flex items-center gap-1.5">
+              <i class="fa-solid fa-user-shield text-rose-400"></i> Audited Approvals
+            </span>
+          </div>
+
+          <!-- Capability 7 -->
+          <div class="bg-slate-950/60 border border-slate-800/90 rounded-2xl p-4 sm:p-5 flex flex-col justify-between hover:border-cyan-500/30 transition-all">
+            <div>
+              <div class="w-9 h-9 rounded-xl bg-cyan-500/10 text-cyan-400 flex items-center justify-center text-base mb-3">
+                <i class="fa-solid fa-code-branch"></i>
+              </div>
+              <h6 class="text-sm font-bold text-white mb-1.5">GitOps & Safe Dry-Run</h6>
+              <p class="text-xs text-slate-400 leading-relaxed">
+                Declarative change sets tracked across <code class="text-cyan-300">pending</code>, <code class="text-cyan-300">approved</code>, <code class="text-cyan-300">applied</code>, and <code class="text-cyan-300">verified</code>. Real mutations are strictly disabled — execution is 100% dry-run only.
+              </p>
+            </div>
+            <span class="mt-3 pt-3 border-t border-slate-800/60 text-[11px] font-mono text-slate-500 flex items-center gap-1.5">
+              <i class="fa-solid fa-ban text-cyan-400"></i> No Live Mutation Risk
+            </span>
+          </div>
+
+          <!-- Capability 8 -->
+          <div class="bg-slate-950/60 border border-slate-800/90 rounded-2xl p-4 sm:p-5 flex flex-col justify-between hover:border-teal-500/30 transition-all">
+            <div>
+              <div class="w-9 h-9 rounded-xl bg-teal-500/10 text-teal-400 flex items-center justify-center text-base mb-3">
                 <i class="fa-solid fa-database"></i>
               </div>
-              <h6 class="text-sm font-bold text-white">Secure Persistence & Rollbacks</h6>
+              <h6 class="text-sm font-bold text-white mb-1.5">Dual-Store & Migrations</h6>
+              <p class="text-xs text-slate-400 leading-relaxed">
+                Supports local SQLite files or shared MySQL 8.4 via Alembic migrations. Validated for multi-process concurrent writes, worker restart survivability, and atomic rate limiting.
+              </p>
             </div>
-            <p class="text-xs text-slate-400 leading-relaxed">
-              Enforces transactional data integrity across MySQL and SQLite with automatic rollback safeguards if unexpected system drift occurs.
-            </p>
-          </div>
-
-          <div class="bg-slate-950/50 border border-slate-800/90 rounded-xl p-4">
-            <div class="flex items-center gap-2.5 mb-2">
-              <div class="w-8 h-8 rounded-lg bg-cyan-500/10 text-cyan-400 flex items-center justify-center text-sm">
-                <i class="fa-solid fa-arrows-spin"></i>
-              </div>
-              <h6 class="text-sm font-bold text-white">Import Validation & Safety</h6>
-            </div>
-            <p class="text-xs text-slate-400 leading-relaxed">
-              Validates legacy persistence imports, guarantees backward-compatible schema migrations, and embeds fail-closed security assertions.
-            </p>
+            <span class="mt-3 pt-3 border-t border-slate-800/60 text-[11px] font-mono text-slate-500 flex items-center gap-1.5">
+              <i class="fa-solid fa-layer-group text-teal-400"></i> Alembic + MySQL 8.4
+            </span>
           </div>
 
         </div>
       </div>
 
-      <!-- Implementation Status: Real vs Roadmap (Credible & Transparent) -->
-      <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mb-8 pt-6 border-t border-slate-800/80 text-xs font-mono">
+      <!-- RECENT ENGINEERING MILESTONE: DASHBOARD UI REFRESH (PRs #151–#154) -->
+      <div class="mb-10 bg-slate-950/70 border border-sky-500/20 rounded-2xl p-5 sm:p-6">
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4 pb-3 border-b border-slate-800">
+          <div class="flex items-center gap-2.5">
+            <div class="w-8 h-8 rounded-lg bg-sky-500/10 text-sky-400 flex items-center justify-center text-sm">
+              <i class="fa-solid fa-desktop"></i>
+            </div>
+            <div>
+              <h5 class="text-sm font-bold text-white">Operations Console & Dashboard UI Refresh</h5>
+              <span class="text-[11px] font-mono text-slate-400">Merged PRs #151 – #154 in Main</span>
+            </div>
+          </div>
+          <span class="px-2.5 py-1 rounded-full bg-sky-500/10 border border-sky-500/30 text-sky-300 text-xs font-mono font-semibold self-start sm:self-auto">
+            /console Frontend Completed
+          </span>
+        </div>
+
+        <p class="text-xs text-slate-300 leading-relaxed mb-4">
+          Through recently merged pull requests, the authenticated browser console at <code class="text-sky-300 font-mono">/console</code> was fully revamped from a lightweight utility into a modern dark-mode cloud operations workspace:
+        </p>
+
+        <div class="grid grid-cols-1 md:grid-cols-3 gap-3 text-xs">
+          <div class="bg-slate-900/80 border border-slate-800 rounded-xl p-3.5">
+            <span class="font-mono text-sky-400 font-bold block mb-1">PR #151 & #153: Overview KPIs</span>
+            <p class="text-slate-400 leading-normal">
+              Introduced real-time dashboard cards for EC2 fleet summary, S3 storage footprint, pending approvals count, and dependency readiness indicators.
+            </p>
+          </div>
+          <div class="bg-slate-900/80 border border-slate-800 rounded-xl p-3.5">
+            <span class="font-mono text-indigo-400 font-bold block mb-1">PR #152: Isolated Test Harness</span>
+            <p class="text-slate-400 leading-normal">
+              Isolated fleet summary renderer ensuring browser KPI test independence and clean component modularity across console tabs.
+            </p>
+          </div>
+          <div class="bg-slate-900/80 border border-slate-800 rounded-xl p-3.5">
+            <span class="font-mono text-purple-400 font-bold block mb-1">PR #154: Premium Console Theme</span>
+            <p class="text-slate-400 leading-normal">
+              Engineered a glassmorphic operations visual theme, fixed sidebar workspace navigation, spreadsheet-safe CSV exports, and responsive data tables.
+            </p>
+          </div>
+        </div>
+      </div>
+
+      <!-- SECTION 3: V2 ROADMAP — NEXT ENGINEERING PHASE (Upcoming / Planned) -->
+      <div class="mb-10 bg-gradient-to-br from-purple-950/30 via-slate-950/80 to-slate-950 border border-purple-500/30 rounded-2xl p-5 sm:p-7 relative overflow-hidden">
         
-        <div class="bg-slate-950/70 border border-emerald-500/30 rounded-xl p-4">
-          <div class="flex items-center gap-2 text-emerald-400 font-bold mb-2">
-            <i class="fa-solid fa-circle-check"></i> CURRENTLY IMPLEMENTED & VERIFIED
+        <!-- Header & Status Indicators -->
+        <div class="flex flex-col sm:flex-row sm:items-center justify-between gap-3 mb-4 pb-4 border-b border-purple-500/20">
+          <div class="flex items-center gap-3">
+            <div class="w-10 h-10 rounded-xl bg-purple-500/10 border border-purple-500/30 text-purple-400 flex items-center justify-center text-lg">
+              <i class="fa-solid fa-rocket"></i>
+            </div>
+            <div>
+              <h5 class="text-base sm:text-lg font-bold text-white tracking-tight">V2 — Next Engineering Phase</h5>
+              <div class="flex items-center gap-2 mt-0.5">
+                <span class="text-xs font-mono text-purple-300 font-semibold uppercase tracking-wider">Status: UPCOMING / PLANNED</span>
+                <span class="text-slate-600">•</span>
+                <span class="text-xs font-mono text-slate-400">Scheduled Kickoff: <strong class="text-white">23 November 2026</strong></span>
+              </div>
+            </div>
           </div>
-          <ul class="space-y-1.5 text-slate-300 list-disc list-inside">
-            <li>Multi-tenant AWS discovery via per-tenant STS AssumeRole</li>
-            <li>S3 security posture audits (Encryption, Public Access Block, ACLs)</li>
-            <li>EC2 Security Group vulnerability & ingress rule analyzer</li>
-            <li>Bearer-token RBAC, rate-limiting & Prometheus metrics endpoint</li>
-            <li>Comprehensive 2,000+ test suite via pytest & non-root Docker builds</li>
-          </ul>
+          <span class="px-3 py-1 rounded-full bg-purple-500/20 border border-purple-400/40 text-purple-200 text-xs font-mono font-bold self-start sm:self-auto">
+            ROADMAP BACKLOG
+          </span>
         </div>
 
-        <div class="bg-slate-950/70 border border-sky-500/30 rounded-xl p-4">
-          <div class="flex items-center gap-2 text-sky-400 font-bold mb-2">
-            <i class="fa-solid fa-compass"></i> ON-GOING ENGINEERING & ROADMAP
-          </div>
-          <ul class="space-y-1.5 text-slate-300 list-disc list-inside">
-            <li>Autonomous LLM diagnostic synthesis loop with prompt guardrails</li>
-            <li>Closed-loop automated remediation orchestrator with state snapshotting</li>
-            <li>Zero-downtime rollback controller and automated Canary verification</li>
-            <li>Multi-region failover and distributed cluster telemetry ingestion</li>
-          </ul>
-        </div>
+        <p class="text-xs text-slate-300 leading-relaxed mb-6">
+          <strong class="text-purple-300 font-semibold">Roadmap Transparency:</strong> The items below represent our next planned engineering sprint starting 23 November 2026. These focus areas are explicitly separated from completed V1 functionality and will not be marked as complete until fully implemented, tested with regression suites, and merged into main.
+        </p>
 
+        <!-- 6 Planned Focus Areas -->
+        <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-3.5 sm:gap-4">
+          
+          <div class="bg-slate-900/80 border border-purple-500/20 rounded-xl p-4 hover:border-purple-500/40 transition-all">
+            <div class="flex items-center gap-2 mb-2">
+              <span class="w-6 h-6 rounded-md bg-purple-500/10 text-purple-300 font-mono text-xs font-bold flex items-center justify-center">01</span>
+              <h6 class="text-xs font-bold text-white">Universal Tenant Isolation</h6>
+            </div>
+            <p class="text-[11px] text-slate-400 leading-relaxed">
+              Enforce uniform tenant isolation across all resource routes, account boundaries, and shared background tasks; remove shared identity visibility outside admin scopes.
+            </p>
+          </div>
+
+          <div class="bg-slate-900/80 border border-purple-500/20 rounded-xl p-4 hover:border-purple-500/40 transition-all">
+            <div class="flex items-center gap-2 mb-2">
+              <span class="w-6 h-6 rounded-md bg-purple-500/10 text-purple-300 font-mono text-xs font-bold flex items-center justify-center">02</span>
+              <h6 class="text-xs font-bold text-white">Credential Lifecycle & OIDC</h6>
+            </div>
+            <p class="text-[11px] text-slate-400 leading-relaxed">
+              Build automated token issuance, rotation, and revocation mechanisms; integrate external identity providers via OpenID Connect (OIDC) federation.
+            </p>
+          </div>
+
+          <div class="bg-slate-900/80 border border-purple-500/20 rounded-xl p-4 hover:border-purple-500/40 transition-all">
+            <div class="flex items-center gap-2 mb-2">
+              <span class="w-6 h-6 rounded-md bg-purple-500/10 text-purple-300 font-mono text-xs font-bold flex items-center justify-center">03</span>
+              <h6 class="text-xs font-bold text-white">Security Regression Suites</h6>
+            </div>
+            <p class="text-[11px] text-slate-400 leading-relaxed">
+              Implement comprehensive security assertions and negative authorization test matrices across all privileged routes to prevent privilege escalation.
+            </p>
+          </div>
+
+          <div class="bg-slate-900/80 border border-purple-500/20 rounded-xl p-4 hover:border-purple-500/40 transition-all">
+            <div class="flex items-center gap-2 mb-2">
+              <span class="w-6 h-6 rounded-md bg-purple-500/10 text-purple-300 font-mono text-xs font-bold flex items-center justify-center">04</span>
+              <h6 class="text-xs font-bold text-white">Database Reliability & Restore Drills</h6>
+            </div>
+            <p class="text-[11px] text-slate-400 leading-relaxed">
+              Validate multi-replica cluster concurrency, automate MySQL backup and live restore drills, and formalize organizational data retention policies.
+            </p>
+          </div>
+
+          <div class="bg-slate-900/80 border border-purple-500/20 rounded-xl p-4 hover:border-purple-500/40 transition-all">
+            <div class="flex items-center gap-2 mb-2">
+              <span class="w-6 h-6 rounded-md bg-purple-500/10 text-purple-300 font-mono text-xs font-bold flex items-center justify-center">05</span>
+              <h6 class="text-xs font-bold text-white">Deployment Readiness & Guardrails</h6>
+            </div>
+            <p class="text-[11px] text-slate-400 leading-relaxed">
+              Author declarative environment configuration schemas, provide staging deployment definitions, and automate zero-touch configuration validation.
+            </p>
+          </div>
+
+          <div class="bg-slate-900/80 border border-purple-500/20 rounded-xl p-4 hover:border-purple-500/40 transition-all">
+            <div class="flex items-center gap-2 mb-2">
+              <span class="w-6 h-6 rounded-md bg-purple-500/10 text-purple-300 font-mono text-xs font-bold flex items-center justify-center">06</span>
+              <h6 class="text-xs font-bold text-white">Distributed Tracing & Granular Cost</h6>
+            </div>
+            <p class="text-[11px] text-slate-400 leading-relaxed">
+              Introduce OpenTelemetry distributed tracing, Prometheus alert rules, and granular per-tenant/per-resource cloud cost attribution models.
+            </p>
+          </div>
+
+        </div>
       </div>
 
       <!-- Tech Stack Badges Footer -->
-      <div class="pt-6 border-t border-slate-800 flex flex-wrap items-center justify-between gap-4">
+      <div class="pt-6 border-t border-slate-800 flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div class="flex flex-wrap items-center gap-2">
           <span class="text-xs font-mono text-slate-400 mr-1">TECH STACK:</span>
-          <span class="px-2.5 py-1 rounded-md bg-slate-800/80 text-slate-300 text-xs font-mono">Python</span>
+          <span class="px-2.5 py-1 rounded-md bg-slate-800/80 text-slate-300 text-xs font-mono">Python 3.13</span>
           <span class="px-2.5 py-1 rounded-md bg-slate-800/80 text-slate-300 text-xs font-mono">FastAPI</span>
-          <span class="px-2.5 py-1 rounded-md bg-slate-800/80 text-slate-300 text-xs font-mono">AWS (STS, EC2, S3, RDS)</span>
-          <span class="px-2.5 py-1 rounded-md bg-slate-800/80 text-slate-300 text-xs font-mono">Docker</span>
-          <span class="px-2.5 py-1 rounded-md bg-slate-800/80 text-slate-300 text-xs font-mono">MySQL / SQLite</span>
+          <span class="px-2.5 py-1 rounded-md bg-slate-800/80 text-slate-300 text-xs font-mono">AWS (STS, EC2, S3, RDS, CloudWatch)</span>
+          <span class="px-2.5 py-1 rounded-md bg-slate-800/80 text-slate-300 text-xs font-mono">Docker (Non-Root)</span>
+          <span class="px-2.5 py-1 rounded-md bg-slate-800/80 text-slate-300 text-xs font-mono">MySQL 8.4 / SQLite</span>
+          <span class="px-2.5 py-1 rounded-md bg-slate-800/80 text-slate-300 text-xs font-mono">Alembic</span>
           <span class="px-2.5 py-1 rounded-md bg-slate-800/80 text-slate-300 text-xs font-mono">GitHub Actions CI/CD</span>
-          <span class="px-2.5 py-1 rounded-md bg-slate-800/80 text-slate-300 text-xs font-mono">AI / LLM Integrations</span>
-          <span class="px-2.5 py-1 rounded-md bg-slate-800/80 text-slate-300 text-xs font-mono">pytest (2,000+ tests)</span>
+          <span class="px-2.5 py-1 rounded-md bg-slate-800/80 text-slate-300 text-xs font-mono">pytest (2,360+ tests)</span>
+          <span class="px-2.5 py-1 rounded-md bg-slate-800/80 text-slate-300 text-xs font-mono">pip-audit</span>
         </div>
 
-        <a href="https://github.com/vedantoncloud/CloudOps-AI" target="_blank" class="text-sky-400 hover:text-sky-300 font-mono text-xs font-semibold inline-flex items-center gap-1.5">
+        <a href="https://github.com/vedantoncloud/CloudOps-AI" target="_blank" class="text-sky-400 hover:text-sky-300 font-mono text-xs font-semibold inline-flex items-center gap-1.5 shrink-0">
           Explore Code on GitHub <i class="fa-solid fa-arrow-right text-[10px]"></i>
         </a>
       </div>
